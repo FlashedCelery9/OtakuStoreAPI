@@ -1,9 +1,25 @@
-﻿namespace OtakuStoreAPI.DTO_s;
+using System.ComponentModel.DataAnnotations;
 
-public class RegisterDto
+namespace OtakuStoreAPI.DTO_s;
+
+public sealed class RegisterDto
 {
-    public string Username { get; set; } = null!;
-    public string Password { get; set; } = null!;
-    public string ConfirmPassword { get; set; } = null!;
-    public string Email { get; set; } = null!;
+    [Required]
+    [StringLength(256)]
+    public string Username { get; init; } = string.Empty;
+
+    [Required]
+    [EmailAddress]
+    [StringLength(256)]
+    public string Email { get; init; } = string.Empty;
+
+    [Required]
+    public string Password { get; init; } = string.Empty;
+
+    [Required]
+    [Compare(nameof(Password), ErrorMessage = "Паролі не збігаються")]
+    public string ConfirmPassword { get; init; } = string.Empty;
+
+    [StringLength(500)]
+    public string? Address { get; init; }
 }

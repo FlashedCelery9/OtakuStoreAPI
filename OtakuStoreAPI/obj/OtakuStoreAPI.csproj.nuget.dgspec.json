@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Rider\\OtakuStoreAPI\\OtakuStoreAPI\\OtakuStoreAPI.csproj": {}
+    "C:\\Users\\Maksym\\Desktop\\compose\\OtakuStoreAPI\\OtakuStoreAPI\\OtakuStoreAPI.csproj": {}
   },
   "projects": {
-    "D:\\Rider\\OtakuStoreAPI\\OtakuStoreAPI\\OtakuStoreAPI.csproj": {
+    "C:\\Users\\Maksym\\Desktop\\compose\\OtakuStoreAPI\\OtakuStoreAPI\\OtakuStoreAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Rider\\OtakuStoreAPI\\OtakuStoreAPI\\OtakuStoreAPI.csproj",
+        "projectUniqueName": "C:\\Users\\Maksym\\Desktop\\compose\\OtakuStoreAPI\\OtakuStoreAPI\\OtakuStoreAPI.csproj",
         "projectName": "OtakuStoreAPI",
-        "projectPath": "D:\\Rider\\OtakuStoreAPI\\OtakuStoreAPI\\OtakuStoreAPI.csproj",
+        "projectPath": "C:\\Users\\Maksym\\Desktop\\compose\\OtakuStoreAPI\\OtakuStoreAPI\\OtakuStoreAPI.csproj",
         "packagesPath": "C:\\Users\\Maksym\\.nuget\\packages\\",
-        "outputPath": "D:\\Rider\\OtakuStoreAPI\\OtakuStoreAPI\\obj\\",
+        "outputPath": "C:\\Users\\Maksym\\Desktop\\compose\\OtakuStoreAPI\\OtakuStoreAPI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Maksym\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -51,6 +51,10 @@
             "MediatR": {
               "target": "Package",
               "version": "[12.5.0, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[11.0.0, )"
             },
             "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
               "target": "Package",

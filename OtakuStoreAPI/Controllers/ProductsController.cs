@@ -1,4 +1,5 @@
 ﻿using MediatR;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
 using OtakuStoreAPI.DTO_s;
@@ -9,7 +10,7 @@ namespace OtakuStoreAPI.Controllers;
 
 [ApiController]
 [Route("products")]
-
+                           
 public class ProductsController(IMediator mediator) : ControllerBase
 {
     [HttpPost("create")]
@@ -34,7 +35,8 @@ public class ProductsController(IMediator mediator) : ControllerBase
         }
         return Ok(res);
     }
-
+    
+    [Authorize]
     [HttpGet("{id}")]
     [ProducesResponseType(StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status400BadRequest)]
